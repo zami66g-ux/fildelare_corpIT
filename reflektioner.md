@@ -13,3 +13,22 @@
 - Ladde till .vargant/ och .env enligt labbinstruktioner.
 - Ladde ocskå till -DS_Store eftersom jag använder macOS.
 
+## 2026-12-10 - Uppgift 1
+
+### Kunskap
+
+- Jag har lärt mig hur NFS fungerar och hur flera Linuxmaskiner kan använda samma delade mapp.
+- Jag har lärt mig hur gruppbehörigheter och SetGID fungerar.
+- Jag har lärt mig hur /etc/fstab används för automatisk montering.
+
+### Svårigheter
+
+- Det svåraste var att få nätverket och SSH-anslutningen att fungera.
+- Jag löste nätverksproblemet genom att använda mobilens internetdelning.
+- Jag hade begränsat diskutrymme och valde därför Linked Clone för klienterna.
+
+### Överväganden
+
+- Jag utgick från Kokchuns föreläsning om NFS.
+- Jag valde att begränsa åtkomsten till klienternas IP-adresser istället för hela nätverket.
+- Jag använde AI som stöd för att få nätverket och SSH-anslutningen att fungera då jag hade samma problem på Linux1.
