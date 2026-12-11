@@ -71,3 +71,16 @@
 - Jag byggde vidare på Kokchuns föreläsning 09 om NFS, framför allt hantering av tjänster, brandvägg och gruppbehörigheter.
 - Jag använde AI som stöd vid installation, konfiguration och felsökning av Samba, eftersom detta inte har gåtts igenom i kursen och läraren tillåter AI i denna uppgift.
 - Jag testade att Samba och NFS fungerade tillsammans genom att skapa en fil från Mac och läsa den från Linuxklienterna.
+
+## 2026-12-11 - Uppgift 5
+
+### Kunskap
+- Jag har lärt mig hur en README kan användas för att ge en tydlig överblick över ett projekt.
+
+### Svårigheter
+- Att välja ut den viktigaste informationen utan att upprepa den detaljerade dokumentationen.
+
+### Överväganden
+- Jag utgick från Kokchuns uppgiftsbeskrivning och valde att hålla README kort och tydlig.
+- Jag valde skärmbilder som visar de viktigaste resultaten.
+- Jag kompletterar avsnittet om Ansible när uppgift 3 är genomförd.
