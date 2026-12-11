@@ -32,3 +32,22 @@
 - Jag utgick från Kokchuns föreläsning om NFS.
 - Jag valde att begränsa åtkomsten till klienternas IP-adresser istället för hela nätverket.
 - Jag använde AI som stöd för att få nätverket och SSH-anslutningen att fungera då jag hade samma problem på Linux1.
+
+## 2026-12-11 - Uppgift 2
+
+### Kunskap
+
+- Jag har lärt mig hur Vagrant fungerar och hur man kan skapa flera virtuella maskiner med hjälp av en Vagrantfile.
+- Jag har lärt mig skillnaden mellan Vagrant och VirtualBox.
+- Jag har fått en bättre förståelse för Infrastructure as Code (IaC).
+
+### Svårigheter
+
+- Jag hade först problem med lösenordet vid installationen av Vagrant.
+- Det uppstod en portkonflikt som Vagrant löste automatiskt.
+
+### Överväganden
+
+- Jag utgick från Kokchuns föreläsning om Vagrant.
+- Jag använde lärarens Vagrantfile och anpassade den för att skapa en till klient.
+- Eftersom jag hade begränsat diskutrymme valde jag att starta en maskin i taget.
