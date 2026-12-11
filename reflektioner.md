@@ -1,4 +1,4 @@
-# Reflektioner - Fildelaren CorpIT
+ Reflektioner - Fildelaren CorpIT
 
 ## 2026-12-09 - Uppgift 0
 
@@ -51,3 +51,23 @@
 - Jag utgick från Kokchuns föreläsning om Vagrant.
 - Jag använde lärarens Vagrantfile och anpassade den för att skapa en till klient.
 - Eftersom jag hade begränsat diskutrymme valde jag att starta en maskin i taget.
+
+## 2026-12-11 - Uppgift 4
+
+### Kunskap
+- Jag har lärt mig hur Samba fungerar och hur Mac och Linux kan använda samma delade mapp.
+- Jag har lärt mig hur Samba-användare och lösenord fungerar.
+- Jag har fått en bättre förståelse för SELinux och brandväggar.
+- Jag har sett hur SetGID fungerar även när filer skapas via Samba.
+
+### Svårigheter
+- Till en början fungerade inte inloggningen från Mac.
+- Jag testade inloggningen lokalt med smbclient och kunde sedan ansluta via Finder.
+- Jag behövde ändra SELinux-kontexten för att Samba skulle få tillgång till mappen.
+
+### Överväganden
+- Jag valde att använda den befintliga NFS-servern istället för att skapa en ny virtuell maskin.
+- Jag behöll SELinux aktiverat och tillät inte gäståtkomst av säkerhetsskäl.
+- Jag byggde vidare på Kokchuns föreläsning 09 om NFS, framför allt hantering av tjänster, brandvägg och gruppbehörigheter.
+- Jag använde AI som stöd vid installation, konfiguration och felsökning av Samba, eftersom detta inte har gåtts igenom i kursen och läraren tillåter AI i denna uppgift.
+- Jag testade att Samba och NFS fungerade tillsammans genom att skapa en fil från Mac och läsa den från Linuxklienterna.
