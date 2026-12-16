@@ -12,6 +12,7 @@ Syftet är att skapa en gemensam fildelningslösning för CorpIT där flera anv�
 - VirtualBox – virtuella maskiner
 - NFS – fildelning mellan Linuxmaskiner
 - Vagrant – skapande av virtuella maskiner
+- Ansible – automatisering av systemkonfiguration
 - Samba – fildelning mellan Linux och Mac
 - SSH – fjärranslutning
 - Git och GitHub – versionshantering
@@ -51,7 +52,21 @@ Bilden visar att alla tre virtuella maskiner är igång.
 
 ## Uppgift 3 – Ansible (BONUS)
 
-Detta avsnitt kompletteras när uppgiften är genomförd.
+Jag använde Ansible för att automatisera konfigurationen av en NFS-server och två klienter som skapades med Vagrant.
+
+Jag utgick från [Kokchuns föreläsning om Ansible](https://github.com/AIgineerAB/linux_intermediate_course/tree/main/11_ansible) och anpassade lärarens inventory och playbook för två klienter.
+
+![Ansible](images/uppgift3/43_ansible_playbook_result.png)
+
+Bilden visar att konfigurationen genomfördes på alla tre maskiner utan fel.
+
+Jag testade även fildelningen och idempotens.
+
+![Idempotens](images/uppgift3/45_ansible_idempotence.png)
+
+Bilden visar att inga nya ändringar behövdes när playbooken kördes en andra gång.
+
+[Läs mer om uppgift 3](uppgift3.md)
 
 ## Uppgift 4 – Samba (BONUS)
 
@@ -75,14 +90,18 @@ Jag har skapat en gemensam fildelningslösning där en Linuxserver, två Linuxkl
 
 NFS används för Linuxklienterna och Samba används för Mac. Jag har även använt Vagrant för att skapa en separat miljö med tre virtuella maskiner.
 
+Med Ansible har jag även automatiserat NFS-konfigurationen i Vagrantmiljön. Jag har verifierat att fildelningen fungerar mellan alla tre maskiner och att playbooken är idempotent.
+
 ## Dokumentation
 
 - [Uppgift 1 – NFS](uppgift1.md)
 - [Uppgift 2 – Vagrant](uppgift2.md)
+- [Uppgift 3 – Ansible](uppgift3.md)
 - [Uppgift 4 – Samba](uppgift4.md)
 - [Reflektioner och lärdomar](reflektioner.md)
 - [Vagrantfile](Vagrantfile)
-
+- [Inventory](inventory.ini)
+- [Ansible playbook](nfs.yml)
 ## Kursmaterial
 
 [Kokchun Giang – Linux Intermediate Course](https://github.com/AIgineerAB/linux_intermediate_course)

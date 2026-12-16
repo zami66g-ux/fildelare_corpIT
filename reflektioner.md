@@ -52,6 +52,32 @@
 - Jag använde lärarens Vagrantfile och anpassade den för att skapa en till klient.
 - Eftersom jag hade begränsat diskutrymme valde jag att starta en maskin i taget.
 
+
+## 2026-12-16 - Uppgift 3
+
+### Kunskap
+
+- Jag har lärt mig hur Ansible kan automatisera konfigurationen av flera Linuxmaskiner.
+- Jag förstår skillnaden mellan inventory och playbook.
+- Jag har fått en bättre förståelse för ACL, SetGID och gruppbehörigheter.
+- Jag har lärt mig vad idempotens innebär och testat det i praktiken.
+
+### Svårigheter
+
+- Att förstå hur variablerna i inventory används i playbooken.
+- Att anpassa lärarens exempel från en till två klienter.
+- Att förstå varningarna under körningen.
+- Fick stöd av AI för att dels förstå variblerna.
+
+### Överväganden
+
+- Jag utgick från Kokchuns föreläsning 11 om Ansible och behöll lärarens kodstruktur.
+- Jag valde att ge båda klienterna åtkomst genom deras specifika IP-adresser.
+- Jag fortsatte använda Vim för att utveckla mina kunskaper i terminalen.
+- Jag testade idempotens genom att köra samma playbook två gånger.
+- Brandväggsuppgiften hoppades över eftersom villkoret för en aktiv firewalld inte uppfylldes.
+
+
 ## 2026-12-11 - Uppgift 4
 
 ### Kunskap
@@ -84,3 +110,5 @@
 - Jag utgick från Kokchuns uppgiftsbeskrivning och valde att hålla README kort och tydlig.
 - Jag valde skärmbilder som visar de viktigaste resultaten.
 - Jag kompletterar avsnittet om Ansible när uppgift 3 är genomförd.
+
+
