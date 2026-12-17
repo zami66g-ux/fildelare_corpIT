@@ -106,3 +106,13 @@ Med Ansible har jag även automatiserat NFS-konfigurationen i Vagrantmiljön. Ja
 
 [Kokchun Giang – Linux Intermediate Course](https://github.com/AIgineerAB/linux_intermediate_course)
 
+## Demonstrationsvideor
+
+Jag har spelat in separata demonstrationsvideor för att visa hur de olika momenten fungerar i praktiken.
+
+- Uppgift 1 – NFS
+- Uppgift 2 – Vagrant
+- Uppgift 3 – Ansible
+- Uppgift 4 – Samba
+
+[Se demonstrationsvideorna på Google Drive](https://drive.google.com/drive/folders/12gHYvyUfy8XhU5lT33fJ-8A6TPrEYC56?usp=sharing)
