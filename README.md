@@ -102,6 +102,7 @@ Med Ansible har jag även automatiserat NFS-konfigurationen i Vagrantmiljön. Ja
 - [Vagrantfile](Vagrantfile)
 - [Inventory](inventory.ini)
 - [Ansible playbook](nfs.yml)
+- [Projektpresentation (PDF)](Linux2.pdf)
 ## Kursmaterial
 
 [Kokchun Giang – Linux Intermediate Course](https://github.com/AIgineerAB/linux_intermediate_course)
